@@ -88,7 +88,6 @@ def main():
             # Exit
             print("Thank you for using the Smart Library Management System!")
             break
-
         else:
             print("Invalid choice. Please select a number between 1 and 10.")
 
