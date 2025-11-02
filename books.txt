@@ -1,2 +1,3 @@
 101,Wangs,wangscorp,20
 0,48 Laws of power,Robert Greene,4
+10,Smart , Owner, 10
